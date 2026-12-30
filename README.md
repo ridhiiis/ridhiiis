@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Ridhi Sukhani 👋
 
-<!--
-**ridhiiis/ridhiiis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Engineering student interested in Software Development, Backend Engineering, and Open Source.
 
-Here are some ideas to get you started:
+-  B.Tech in Computer Science & Engineering | 2027
+-  Programming: Java, Python, JavaScript, C++
+-  Currently learning Backend Development
+-  Building projects in AI/LLMs and Network Monitoring
+- Interested in Software Engineering opportunities and Open Source Contributions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- **Languages:** Java, Python, JavaScript, C++
+- **Web & Backend:** HTML, CSS, Flask, REST APIs
+- **AI & LLM:** LangChain, Pinecone
+- **Tools:** Git, GitHub, Docker
+- **Database:** SQL
+
+## Featured Projects
+
+### AI Medical Chatbot
+AI-powered medical document chatbot using Large Language Models and retrieval-augmented generation.
+
+**Tech Stack:** Python, LangChain, Flask, Pinecone, AWS
+
+[View Repository](https://github.com/ridhiiis/build-a-complete-medical-chatbox-using-llm-flask-and-aws)
+
+### Network Monitor Dashboard
+Implemented network health classification and dynamic health status indicators in a Flask-based monitoring dashboard.
+
+**Tech Stack:** Python, Flask, JavaScript, HTML, CSS
+
+[View Repository](https://github.com/ridhiiis/Network-Monitor-Dashboard)
+
+## Open Source Contributions
+
+### FreeCAD
+Contributed tooltip improvements to the FreeCAD Part workbench settings.
+
+[View Pull Request #31663](https://github.com/FreeCAD/FreeCAD/pull/31663)
+
+## Connect With Me
+
+- [LinkedIn](https://linkedin.com/in/ridhi-sukhani)
+- [GitHub](https://github.com/ridhiiis)
+
+
